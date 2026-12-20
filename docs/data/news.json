@@ -1,5 +1,2111 @@
 {
-  "updated_at": null,
-  "sources": [],
-  "articles": []
+  "updated_at": "2026-12-20T19:54:03.826346+00:00",
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "status": "OK",
+      "count": 20
+    },
+    {
+      "name": "MIT Technology Review",
+      "status": "OK",
+      "count": 10
+    },
+    {
+      "name": "IEEE Spectrum",
+      "status": "OK",
+      "count": 20
+    },
+    {
+      "name": "The Verge",
+      "status": "OK",
+      "count": 10
+    },
+    {
+      "name": "OpenAI",
+      "status": "OK",
+      "count": 60
+    },
+    {
+      "name": "Google DeepMind",
+      "status": "OK",
+      "count": 60
+    },
+    {
+      "name": "Hugging Face",
+      "status": "OK",
+      "count": 60
+    },
+    {
+      "name": "NVIDIA",
+      "status": "OK",
+      "count": 18
+    }
+  ],
+  "articles": [
+    {
+      "id": "b8bb9b15845ecf137424a217",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "1c8c9ef0ec643ef193b892ea",
+      "title": "The Top 5 Computing Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-computing-news-stories-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-20T14:00:02+00:00"
+    },
+    {
+      "id": "4e6206119ca855f2fc72df47",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-20T14:00:00+00:00"
+    },
+    {
+      "id": "f10cdb5d9781640c6011515c",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "id": "c50df3ec948c9e90edf98f85",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-20T12:05:36+00:00"
+    },
+    {
+      "id": "8eb530568dbecf8eab5cd348",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "id": "0c3f8b3731467d2c4d15265c",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-19T21:46:30+00:00"
+    },
+    {
+      "id": "a653e8f5d852eb30f0d04719",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "id": "a140b3dfeba7b00efe1644c2",
+      "title": "The Top 6 Transportation Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-transportation-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-19T15:00:01+00:00"
+    },
+    {
+      "id": "6646cf908f01007540e2e2ac",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "a077186f78fc98deaefc17c8",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "d0f49b9a079a8ef44586cbd6",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-19T14:00:01+00:00"
+    },
+    {
+      "id": "b17f2fbfd07a386d2c3c70bd",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "id": "d33c5a1448ac877035e59f09",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "id": "b90502634573b200514b604e",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "id": "24956d640872dca656ca90ba",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-19T12:15:32+00:00"
+    },
+    {
+      "id": "5a4aabd9d1c060c314d88bd4",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "category": "Sustainability",
+      "published": "2026-12-18T23:23:02+00:00"
+    },
+    {
+      "id": "a24cd2b82a0086e6cd4019a9",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "id": "fe4cbae8cf994029532b2bec",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T21:59:31+00:00"
+    },
+    {
+      "id": "2e4fa935b2851ec2a1231378",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T21:06:44+00:00"
+    },
+    {
+      "id": "712927d025db74dd1f1b424a",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica",
+      "category": "Security",
+      "published": "2026-12-18T20:48:59+00:00"
+    },
+    {
+      "id": "a61e93944664ea591fadb2ce",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T19:40:03+00:00"
+    },
+    {
+      "id": "8938ba185c47231cdbddd044",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T18:41:54+00:00"
+    },
+    {
+      "id": "7006916e2d14286c238aae08",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T17:59:32+00:00"
+    },
+    {
+      "id": "0b36b43c7ba8af461b738930",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T17:45:32+00:00"
+    },
+    {
+      "id": "28e33c19c210119c51ae0cf3",
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-18T17:30:01+00:00"
+    },
+    {
+      "id": "1afaa5f070ef643bd4102b0b",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "id": "fac4abea06e12d06f2c62063",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T17:00:22+00:00"
+    },
+    {
+      "id": "6ccbd78e87bbc27d93b79416",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T17:00:17+00:00"
+    },
+    {
+      "id": "079f19b76519cc9c95f132f1",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T16:33:45+00:00"
+    },
+    {
+      "id": "a06b89879a69ae479e6824a3",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T15:47:52+00:00"
+    },
+    {
+      "id": "d781621eea69b09dcd50c509",
+      "title": "The Top 5 Military Tech Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-military-tech-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-18T15:00:02+00:00"
+    },
+    {
+      "id": "58b31395e20b68272a9462c3",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-18T14:00:01+00:00"
+    },
+    {
+      "id": "74b25d94af48d62505d7afaf",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-18T13:10:00+00:00"
+    },
+    {
+      "id": "e297fc9192f6624ce7909ff1",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-18T12:00:01+00:00"
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fbd3da",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "id": "84b444365377eb5c083aa2ef",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "id": "89e318dead23de8079510543",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "id": "88243b2551bd3a7bd598ae39",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "id": "59a3bc9939b05d6be576fd5b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a91d7fdd08",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "id": "5bd559d3620895a8d14f1b8d",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "cafa28babd98a68fd2cb6f83",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "d83a856607b58afde171dc27",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "30bc467cf00aa22895aa281c",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "69748ed582278ac19b50f77d",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "7861a2e65be39e795e7fdd0d",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-17T21:45:45+00:00"
+    },
+    {
+      "id": "d8c95f32a4ac17913c647fa8",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-17T20:51:14+00:00"
+    },
+    {
+      "id": "28fdbc80b12a55a7835613c0",
+      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-17T19:26:05+00:00"
+    },
+    {
+      "id": "26040c66e29ca444920fb7a5",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-17T19:24:18+00:00"
+    },
+    {
+      "id": "02d160b3780ca025d78cf7ad",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-17T18:30:17+00:00"
+    },
+    {
+      "id": "ee706ac258555a120e8475b6",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-17T17:52:43+00:00"
+    },
+    {
+      "id": "5beef147a7815df463331e9f",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA",
+      "category": "AI",
+      "published": "2026-12-17T17:00:35+00:00"
+    },
+    {
+      "id": "87588e29dd0215bb95082882",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "c95e2a8f229cc00579b38475",
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-17T14:00:01+00:00"
+    },
+    {
+      "id": "9bbad7c0f8840e97f0975263",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-17T13:10:00+00:00"
+    },
+    {
+      "id": "919c8e63bc8903cd42dcaacf",
+      "title": "Can Congress Take Back Control of U.S. Science and Tech Policy?",
+      "url": "https://spectrum.ieee.org/zoe-lofgren-science-policy",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-17T13:00:01+00:00"
+    },
+    {
+      "id": "32534dffa407f99434889662",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-17T11:00:00+00:00"
+    },
+    {
+      "id": "ae3d9de5f0b57572b28fbd16",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-17T09:40:09+00:00"
+    },
+    {
+      "id": "a9e79e8ade0e86345d99eb78",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "995fb32450b59999efcb1b63",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "41ca1e71c1d1023b9e2cd0d5",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "f2fa605e58ec3ccf4577111f",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-16T20:03:38+00:00"
+    },
+    {
+      "id": "ec20092f3711ddfada3f3af4",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-16T16:00:35+00:00"
+    },
+    {
+      "id": "731237476c55208779837d2b",
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "url": "https://spectrum.ieee.org/formal-verification-code",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-16T16:00:02+00:00"
+    },
+    {
+      "id": "c38f46698018d3173031d0cc",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-16T15:00:02+00:00"
+    },
+    {
+      "id": "ea44013a5cdd9039471e4605",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-16T14:10:00+00:00"
+    },
+    {
+      "id": "7ab54a461168ded830e9b7b3",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "id": "c53bd663f882149e5ced2f26",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "id": "b274f631b75044d1dbb70e34",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-16T12:20:44+00:00"
+    },
+    {
+      "id": "b9e09e746230010f2793a560",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "620dd4cd8a62a45fc0100628",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "21f8014500f758da61894386",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "6b2e7b3a5c370fec9ac52ac4",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-15T18:01:30+00:00"
+    },
+    {
+      "id": "e86aae62215a24bc76a7862c",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "Software",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "id": "4e15380ee7ce05b52ce0f9e5",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "id": "eae2e5f8a61966bbe6cb3756",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-15T17:53:30+00:00"
+    },
+    {
+      "id": "b0322f4778df8572a9539599",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-15T15:47:52+00:00"
+    },
+    {
+      "id": "a83e276b86e03943633c2af1",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-15T15:13:08+00:00"
+    },
+    {
+      "id": "73ae92d3eb868e85cf543c7b",
+      "title": "Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting",
+      "url": "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-15T15:00:03+00:00"
+    },
+    {
+      "id": "a77085a7096d820840fb978f",
+      "title": "Why Platforms Still Struggle to Separate Bots From Humans",
+      "url": "https://spectrum.ieee.org/bot-detection-social-media",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-15T14:00:01+00:00"
+    },
+    {
+      "id": "ed31e642bebe07b1f1f8d33c",
+      "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+      "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-15T13:00:01+00:00"
+    },
+    {
+      "id": "5efddc4eda891ef0d9d48ba7",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-15T09:55:26+00:00"
+    },
+    {
+      "id": "4e8d7ac29fe69b03c9dcc68b",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "id": "297804c941d40c1c012f72d7",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-15T06:00:00+00:00"
+    },
+    {
+      "id": "1e8315f87ebad291c6264fd0",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "id": "b8d15c129b8995d54fb4d67d",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "id": "974ad9b2839a5e5f6e747d1b",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-14T18:00:00+00:00"
+    },
+    {
+      "id": "07658956d3a447949aaa42a8",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-14T18:00:00+00:00"
+    },
+    {
+      "id": "753f06bdc4db4339fd31cbc0",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA",
+      "category": "AI",
+      "published": "2026-12-14T17:00:57+00:00"
+    },
+    {
+      "id": "bd17c3db88d7dc4efd75c574",
+      "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-14T15:30:01+00:00"
+    },
+    {
+      "id": "c3be89a6da4cae4a8f3cc4f1",
+      "title": "After Voyager: New Horizons Probes Deep Space",
+      "url": "https://spectrum.ieee.org/voyager",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-14T14:00:02+00:00"
+    },
+    {
+      "id": "7351af3bc1c7adc9886f3697",
+      "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-14T13:00:01+00:00"
+    },
+    {
+      "id": "062ab09e0119b326dbd6b47a",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "id": "be7dd943d58146611d41c5ec",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "Software",
+      "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "cf43bdf1328935a67eb62f09",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "5410625b4f9dcddccce55f13",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "Software",
+      "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "275c095c9d741d5e3f9b0ec8",
+      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-12T14:00:01+00:00"
+    },
+    {
+      "id": "c530ccf1893932c2fbedac9b",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "2604e96f15ad0cdc3bdd86f6",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-11T17:30:02+00:00"
+    },
+    {
+      "id": "34c9d7b5e73b0d86ce3013ff",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-11T14:59:34+00:00"
+    },
+    {
+      "id": "4712002a023699df3a9e2a26",
+      "title": "Humans Have Rights. Machines Do Not.",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-11T13:06:01+00:00"
+    },
+    {
+      "id": "e81222d1930030d56abfa0c1",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "3b891474f1ec041d53fe08eb",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "5232e4b68b587092bc7d4e96",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "6aa30f785d4a7dc835918b75",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-10T17:06:40+00:00"
+    },
+    {
+      "id": "41662e5aecd5b067d63cb06e",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-10T15:00:00+00:00"
+    },
+    {
+      "id": "cf030aa2cfc262793e890312",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-10T14:00:00+00:00"
+    },
+    {
+      "id": "454c1a6080b4d980ec7bd0ea",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-10T13:59:25+00:00"
+    },
+    {
+      "id": "262bf506e3e1dae9622e476f",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "id": "83f53d7fcbd43b0dff8ade29",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-10T09:18:08+00:00"
+    },
+    {
+      "id": "4009cd96dd72937025034d39",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "id": "cfa192dac0f252fe3815cdc3",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "e139230d88f71be26c8c3aa1",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "361e2de483d07cc468862547",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "28093f77227eb7cb76965558",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-09T19:14:53+00:00"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38cbb6",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-09T18:00:00+00:00"
+    },
+    {
+      "id": "8e6b1c07d0ac437b58100fde",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "id": "d07834eb3d561c9210d3e331",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-09T09:00:00+00:00"
+    },
+    {
+      "id": "39b148bd8d8c41677030d35e",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4db22",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "id": "f63e5d0156b1508041544337",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-08T16:12:03+00:00"
+    },
+    {
+      "id": "bc6025967d0f52e622b20798",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "id": "dc8607cd040230b3eae8da4c",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "id": "6e720a665ec56d087e1ee869",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "id": "9d9823e93f22dcd61429d201",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff7e596c62",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "id": "c1161beae27cd07e090fad35",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-07T23:05:46+00:00"
+    },
+    {
+      "id": "1db277e961ee58c48959dd2d",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-07T22:09:17+00:00"
+    },
+    {
+      "id": "d46886757902f8d6781075dd",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "id": "4f74d0be62886077cb1d8596",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "id": "d5586bff1aad9fb6a4c5d0d1",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "5eca8860eaebf67e99754b5d",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "bf8ca1f193d0a6c2772a2778",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-03T23:53:06+00:00"
+    },
+    {
+      "id": "3a9595ec72d2a84a6388a55c",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-03T23:41:53+00:00"
+    },
+    {
+      "id": "3536a8cadcdfd28c92580b7a",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-03T17:43:50+00:00"
+    },
+    {
+      "id": "01df601e34740c0609b79094",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "NVIDIA",
+      "category": "AI",
+      "published": "2026-12-03T16:00:33+00:00"
+    },
+    {
+      "id": "4cb875fa8c036c79f5f03afb",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "945434b71ed25cba06492454",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "3e66faa090f5761e701ab1de",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-03T08:00:00+00:00"
+    },
+    {
+      "id": "0570db0b3beb70ac2e0fd192",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-02T21:58:18+00:00"
+    },
+    {
+      "id": "b29cd02dde08de0185ebe863",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "cb268dfcb2ffdabc133d69ee",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "8d911eb36001a8ea18e116ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-02T15:06:47+00:00"
+    },
+    {
+      "id": "5bd1befd09e03063d77ca0e1",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "id": "208b3a1dea49e9e649011000",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-02T01:19:00+00:00"
+    },
+    {
+      "id": "1e64b36b869d8d72f4a236f7",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T01:05:00+00:00"
+    },
+    {
+      "id": "29451cfad35c65c6713a33b4",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "b0b0d8a03e09294cc39e6c1f",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "Software",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "02aec8b53abe4b2322f6e84c",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "8fe571ad384ef01f083e9297",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "a58b563236f7ed13b40d850e",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "NVIDIA",
+      "category": "Software",
+      "published": "2026-12-01T23:13:57+00:00"
+    },
+    {
+      "id": "d0e9259108e0dd67377f30fe",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-01T22:23:50+00:00"
+    },
+    {
+      "id": "1f282b975e7eca9219ac2091",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-01T22:12:59+00:00"
+    },
+    {
+      "id": "38c35aacca94d0ae047fbcb7",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA",
+      "category": "AI",
+      "published": "2026-12-01T18:00:22+00:00"
+    },
+    {
+      "id": "44bff40c9fe9a872e50ffd0a",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-01T17:01:46+00:00"
+    },
+    {
+      "id": "8865f1872d6a4d13141ec0cb",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-01T16:58:29+00:00"
+    },
+    {
+      "id": "0578a492dd719d53474689d4",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-01T16:30:00+00:00"
+    },
+    {
+      "id": "a0301e55837439a5c8d3d5d3",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA",
+      "category": "AI",
+      "published": "2026-12-01T10:00:52+00:00"
+    },
+    {
+      "id": "b84e219ff43e3a585809fcd8",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-01T10:00:47+00:00"
+    },
+    {
+      "id": "fe60ee37811638a261d101e9",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source": "NVIDIA",
+      "category": "Hardware",
+      "published": "2026-12-01T10:00:31+00:00"
+    },
+    {
+      "id": "10d2162787d225ebcdd5949b",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "category": "Software",
+      "published": "2026-11-30T22:15:02+00:00"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f2cde",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-30T15:10:01+00:00"
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca8d43",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-30T11:16:32+00:00"
+    },
+    {
+      "id": "c342853d324ffd162b14ad2e",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf66c5e",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55951e",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "edaed740a369273314dc42e4",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "id": "c2bd7953104652e48b060cb8",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "a734da9d3a1d876054f86e6e",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-26T11:37:17+00:00"
+    },
+    {
+      "id": "819f2bb8e324e5e7f3ab174f",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "df3be113c8aed13fbadf7f5f",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": "10ef75306f1db512480f0ddb",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-24T13:07:53+00:00"
+    },
+    {
+      "id": "ac2f786b30f6d45772c42167",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-24T13:00:00+00:00"
+    },
+    {
+      "id": "7758c04a629331bf96383fb7",
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-24T11:00:00+00:00"
+    },
+    {
+      "id": "89a905d5eae9fa3ef5a8af6c",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "a3c9028eefd69cfd15ff27f4",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "7e14b56be674430859075a7f",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "b0689cf87ab570a441c88635",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-23T21:20:00+00:00"
+    },
+    {
+      "id": "3ffa5c39e01e3431aafb68b8",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-23T16:59:40+00:00"
+    },
+    {
+      "id": "10878202550bbbf922d1872a",
+      "title": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "id": "1259b534687dd8b3171199ff",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "id": "00d52199bef25f9eda98fa79",
+      "title": "How to build and maintain an agentic evaluation",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-23T00:00:00+00:00"
+    },
+    {
+      "id": "1a10f1676d46fc01a909d8ea",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-11-22T00:00:00+00:00"
+    },
+    {
+      "id": "824c03b970f1dc58cad67633",
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "701a571706ec6c00de8bbc6a",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "95da0fde7d56c751139e0cc7",
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T21:35:43+00:00"
+    },
+    {
+      "id": "038b605491b0a4a8e08226c1",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T21:35:43+00:00"
+    },
+    {
+      "id": "f0b81ce3c14612880642c854",
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-18T19:54:56+00:00"
+    },
+    {
+      "id": "e55c8f2df06c07ffc92b5ea2",
+      "title": "Why your fine-tuning job takes longer than the FLOPs say",
+      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-18T18:53:43+00:00"
+    },
+    {
+      "id": "cac57b5217ba2caa29c847df",
+      "title": "Genie 4 is now available",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-18T18:13:42+00:00"
+    },
+    {
+      "id": "ec56b5eff9affb1c339e466c",
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-18T00:00:00+00:00"
+    },
+    {
+      "id": "5b89a2db7f60ae9099b72ca7",
+      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-18T00:00:00+00:00"
+    },
+    {
+      "id": "8ec21efa2c62273428cb36f4",
+      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+      "url": "https://huggingface.co/blog/openrouter",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-16T00:00:00+00:00"
+    },
+    {
+      "id": "84ec87286cb35a64f463f064",
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-12T19:07:35+00:00"
+    },
+    {
+      "id": "c7a410ad3b8628097c727867",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-12T18:00:50+00:00"
+    },
+    {
+      "id": "cbda9238a3684b28e47a3f03",
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "id": "833534b672b8daa32acea1a5",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-11T15:00:15+00:00"
+    },
+    {
+      "id": "19b4fcb1faac9c9bdbccd358",
+      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-11T05:01:16+00:00"
+    },
+    {
+      "id": "11568aa8dfcf9a3c07504fe2",
+      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+      "url": "https://huggingface.co/blog/token-pooling",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-11T00:00:00+00:00"
+    },
+    {
+      "id": "6d8eb3bcd497222db1584f1a",
+      "title": "Gemini 4 Carbon is now available",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "source": "Google DeepMind",
+      "category": "Sustainability",
+      "published": "2026-11-10T16:03:47+00:00"
+    },
+    {
+      "id": "f321c904268bcef29356d2d1",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "source": "Google DeepMind",
+      "category": "Software",
+      "published": "2026-11-10T12:02:28+00:00"
+    },
+    {
+      "id": "d0f9bf46fa9dba7cc8efaedf",
+      "title": "Opening the datasets behind our AI weather models",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-10T11:13:04+00:00"
+    },
+    {
+      "id": "cb93d68b445c05b0e3dc3bb4",
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-10T00:00:00+00:00"
+    },
+    {
+      "id": "5f3963726dbe36e6ccf9753b",
+      "title": "Decision Models in Hugging Face",
+      "url": "https://huggingface.co/blog/decision",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-10T00:00:00+00:00"
+    },
+    {
+      "id": "8827aad4505e69ef98eb5a35",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-09T19:51:47+00:00"
+    },
+    {
+      "id": "55d059b88c6c576a2f3d9ab4",
+      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-09T12:34:29+00:00"
+    },
+    {
+      "id": "13e4c95dcbaa6d34090ed25c",
+      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "id": "f09d7876c1e95fcaa2b60c32",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-05T17:05:16+00:00"
+    },
+    {
+      "id": "c65c7708e93995ca45416c5e",
+      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+      "url": "https://huggingface.co/blog/phonon-tts",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "id": "32d4e91d243ef07f0795379b",
+      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-04T17:50:10+00:00"
+    },
+    {
+      "id": "da38bc697163569b34347a26",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-11-03T17:01:49+00:00"
+    },
+    {
+      "id": "4d3938441f216409a8f1b94c",
+      "title": "Palette: teaching a small model to build decks in your design language",
+      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-03T16:35:36+00:00"
+    },
+    {
+      "id": "63945bc794809749828fed7a",
+      "title": "CWE-bench v2: More coverage, quality, and transparency",
+      "url": "https://huggingface.co/blog/cwe-bench",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "id": "a6f54d325d31634f891659b5",
+      "title": "Transformers Model Integration Contracts",
+      "url": "https://huggingface.co/blog/transformers-mic",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-11-03T00:00:00+00:00"
+    },
+    {
+      "id": "1b296d8bb115085d301f1a9a",
+      "title": "Speeding up planning decisions with AI",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-30T14:18:30+00:00"
+    },
+    {
+      "id": "e508e29ae812fe586e8d0493",
+      "title": "Granite Switch 4.1.1 — Update models like you update software",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "source": "Hugging Face",
+      "category": "Software",
+      "published": "2026-10-29T13:37:07+00:00"
+    },
+    {
+      "id": "718617961cab3abcc8e8a051",
+      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+      "url": "https://huggingface.co/blog/announcing-project-protostar",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "id": "b6b30743068c26272d898fb0",
+      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+      "url": "https://huggingface.co/blog/mistral-large4",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "id": "6394645bd5105adc5435eb92",
+      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+      "url": "https://huggingface.co/blog/anydecisionmodel",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-10-29T00:00:00+00:00"
+    },
+    {
+      "id": "e8e0cb1d0e685ced8c0e7ac9",
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "source": "Google DeepMind",
+      "category": "Sustainability",
+      "published": "2026-10-28T17:00:58+00:00"
+    },
+    {
+      "id": "1c5b51464767c2ad29498f22",
+      "title": "Build specialized multimodal models with LFM3",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-10-27T17:16:52+00:00"
+    },
+    {
+      "id": "393575ee7d83ff0a65d333d8",
+      "title": "Genie 4: A new generation of world simulation",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-27T16:01:38+00:00"
+    },
+    {
+      "id": "2b3f616d26d343fed7789052",
+      "title": "Does Your Model Run on AWS Trainium? Look It Up",
+      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-10-23T00:00:00+00:00"
+    },
+    {
+      "id": "301925b8adfcebab105ac576",
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-22T14:30:24+00:00"
+    },
+    {
+      "id": "ad09b0946a60b7ff505a8aa2",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-15T16:08:03+00:00"
+    },
+    {
+      "id": "36a7e1c23fbbe3b1fdc0232b",
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-14T02:00:14+00:00"
+    },
+    {
+      "id": "8b1ab1df41ac00d8450a9c25",
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-13T19:43:07+00:00"
+    },
+    {
+      "id": "94cc08977f17740f09c1909b",
+      "title": "Gemini 4 Argon for Robotics",
+      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-13T16:01:58+00:00"
+    },
+    {
+      "id": "851107eacfc8ba0f286d51c3",
+      "title": "Gemini 4 Argon: Built to solve your hardest problems",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-13T16:01:52+00:00"
+    },
+    {
+      "id": "c11a83f73b42d75639443284",
+      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-10-06T19:57:04+00:00"
+    },
+    {
+      "id": "ce56aa83d0064ef1be25967d",
+      "title": "Gemini 4 Argon: our next era of frontier intelligence",
+      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-30T20:01:45+00:00"
+    },
+    {
+      "id": "c696e8b1f34224735a5b522f",
+      "title": "Introducing SynthID Bio",
+      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-30T15:03:07+00:00"
+    },
+    {
+      "id": "34692efacd3b982a5758af6c",
+      "title": "Introducing Gemini 3.8 Live with Live Avatar",
+      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-24T16:20:39+00:00"
+    },
+    {
+      "id": "68ead6b6af2b71441cd0f5e7",
+      "title": "Advancing Private AI Compute with secure, server-side memory",
+      "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-23T16:00:57+00:00"
+    },
+    {
+      "id": "81481aa316e38773fdfe4ad8",
+      "title": "Gemini 3.8 text-to-speech says hello",
+      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-23T15:25:14+00:00"
+    },
+    {
+      "id": "947e89eaa83a27aef331dc76",
+      "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-15T17:05:57+00:00"
+    },
+    {
+      "id": "f0e27f432f48fb866973d706",
+      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-08T14:00:15+00:00"
+    },
+    {
+      "id": "2b0379511ea0511400ff6f84",
+      "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+      "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-03T15:02:08+00:00"
+    },
+    {
+      "id": "d721843382f3485e8d6d91c4",
+      "title": "Proactive cyber defense for governments and enterprises",
+      "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-02T16:24:24+00:00"
+    },
+    {
+      "id": "63b19b50b4021cb509d5c4a6",
+      "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-02T16:18:31+00:00"
+    },
+    {
+      "id": "20b040f8e58f31e967731512",
+      "title": "Introducing agentic video understanding with Gemini",
+      "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-09-01T17:08:51+00:00"
+    },
+    {
+      "id": "74b1125af8681de125d4851c",
+      "title": "Gemini Omni 1.1 Flash lets you build with more control",
+      "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-27T16:11:32+00:00"
+    },
+    {
+      "id": "71c43cf780d371eea28301d0",
+      "title": "Piloting the world's first double-blind AI evaluations",
+      "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-27T12:59:16+00:00"
+    },
+    {
+      "id": "ac6eb9276806c2f8127da583",
+      "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+      "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-26T17:01:00+00:00"
+    },
+    {
+      "id": "835a331a5b20ce16b68a1eb7",
+      "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+      "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-21T11:59:48+00:00"
+    },
+    {
+      "id": "43643a3dd841363b8ac91be3",
+      "title": "Introducing Gemini 3.7 Flash",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-13T17:04:18+00:00"
+    },
+    {
+      "id": "1357a9ae7911e1d557ac7ffa",
+      "title": "Putting sign language AI into users’ hands",
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-12T14:01:59+00:00"
+    },
+    {
+      "id": "1986eab2e2ed84ba8b77a11b",
+      "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-08-06T15:06:15+00:00"
+    },
+    {
+      "id": "614d79e4a866af7d0adf4631",
+      "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+      "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-30T15:00:59+00:00"
+    },
+    {
+      "id": "05b5e14c97505dcc55095fc0",
+      "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+      "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-29T16:02:10+00:00"
+    },
+    {
+      "id": "42a1992e4b242ffc8c8c0940",
+      "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-28T13:21:37+00:00"
+    },
+    {
+      "id": "a821810ee2b72f1657951f98",
+      "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+      "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-22T13:38:54+00:00"
+    },
+    {
+      "id": "e38a2bc2474832f28ea96744",
+      "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-21T15:16:30+00:00"
+    },
+    {
+      "id": "b5de177ccc831b459c55321b",
+      "title": "Introducing Gemini 3.5 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-17T15:00:11+00:00"
+    },
+    {
+      "id": "53ad893ddb18c2e18d2eccad",
+      "title": "Our approach to bioresilience",
+      "url": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-07-16T09:30:42+00:00"
+    }
+  ]
 }
