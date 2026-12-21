@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:50:48.885765+00:00",
+  "updated_at": "2026-12-21T15:40:31.088814+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -43,6 +43,118 @@
     }
   ],
   "articles": [
+    {
+      "id": "fb3ed392f9ffda6902e4b280",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T15:19:10+00:00"
+    },
+    {
+      "id": "7f6d1f5dd57263c0a508c9c8",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "url": "https://spectrum.ieee.org/chinese-memory-industry",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-21T15:00:02+00:00"
+    },
+    {
+      "id": "50cb8b93fdd07ac470964d9e",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T15:00:00+00:00"
+    },
+    {
+      "id": "5d5b229ad01fe96a30276889",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T14:41:07+00:00"
+    },
+    {
+      "id": "8534027eddb6bcc6c44e438e",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-21T14:00:01+00:00"
+    },
+    {
+      "id": "330def6cec5a330b5f472c23",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "9935b53850acd7226995d226",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "eff93960f46636cedb9dfc1f",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-21T13:10:00+00:00"
+    },
+    {
+      "id": "d38cc4fdf18feafc4e4f8a27",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "id": "07551904032323b22f3842b9",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "id": "e5f8765ed684959f46e51152",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T11:53:59+00:00"
+    },
+    {
+      "id": "7c3d6a5197b8185d03d80075",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8693b",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T06:00:00+00:00"
+    },
+    {
+      "id": "7686e777aa8296aa1571d7e9",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T05:44:00+00:00"
+    },
     {
       "id": "07e44abd1b4fe77c222568d8",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
