@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:40:31.088814+00:00",
+  "updated_at": "2026-12-21T23:05:19.839727+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -43,6 +43,174 @@
     }
   ],
   "articles": [
+    {
+      "id": "8e9a121d2cb8f843fad9344e",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T22:37:01+00:00"
+    },
+    {
+      "id": "cf29934cb3b2b59739ea7b6e",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T22:11:56+00:00"
+    },
+    {
+      "id": "3ecd191bae41a4bdba1d690e",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T21:44:38+00:00"
+    },
+    {
+      "id": "dce3c12c9b39a129f27ee58c",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T21:42:20+00:00"
+    },
+    {
+      "id": "94e30b55b412fe5a14e57361",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T21:31:05+00:00"
+    },
+    {
+      "id": "32295bde6758c43119c91edb",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-21T21:08:03+00:00"
+    },
+    {
+      "id": "bb9753572b722e640dbc0fff",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T20:50:41+00:00"
+    },
+    {
+      "id": "6bd8d134b36516b1a81282bd",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "category": "Sustainability",
+      "published": "2026-12-21T20:29:59+00:00"
+    },
+    {
+      "id": "9ac25fc99c0443376c410ea4",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-21T19:26:41+00:00"
+    },
+    {
+      "id": "3949b015f5d0fba3450232e5",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T19:11:18+00:00"
+    },
+    {
+      "id": "ca91afae2c586c19c11d0fbf",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T19:08:04+00:00"
+    },
+    {
+      "id": "48563e6cfd429872f5552660",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "id": "67626c11204e8ab4f9dea6b1",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-21T18:12:39+00:00"
+    },
+    {
+      "id": "0c0730cd14b6c1c4aba5cf19",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T17:57:29+00:00"
+    },
+    {
+      "id": "d451c32c28c12e602a5c7cef",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "category": "Security",
+      "published": "2026-12-21T17:22:16+00:00"
+    },
+    {
+      "id": "52890464b930b8e67fe19c59",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-21T17:08:49+00:00"
+    },
+    {
+      "id": "3a291070e2436960064661e0",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T16:54:31+00:00"
+    },
+    {
+      "id": "103d175ecc33b4d177b90f52",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-21T16:00:33+00:00"
+    },
+    {
+      "id": "03bc6bccd951a57f4d0ae90e",
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-21T16:00:02+00:00"
+    },
+    {
+      "id": "0f09c722e1f112c86f392a07",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T15:45:26+00:00"
+    },
+    {
+      "id": "9563db2297d84edd732ec2dd",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T15:42:24+00:00"
+    },
     {
       "id": "fb3ed392f9ffda6902e4b280",
       "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
@@ -162,6 +330,14 @@
       "source": "The Verge",
       "category": "AI",
       "published": "2026-12-21T02:03:04+00:00"
+    },
+    {
+      "id": "7bcfd617ed679f324479c874",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T00:00:00+00:00"
     },
     {
       "id": "b8bb9b15845ecf137424a217",
@@ -365,7 +541,7 @@
     },
     {
       "id": "28e33c19c210119c51ae0cf3",
-      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
       "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
       "source": "IEEE Spectrum",
       "category": "Hardware",
@@ -1089,6 +1265,14 @@
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "source": "Hugging Face",
       "category": "AI",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "cb335a570ca5c6d21bff245f",
+      "title": "Firmware Vulnerability Research With Codex",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "source": "OpenAI",
+      "category": "Security",
       "published": "2026-12-10T00:00:00+00:00"
     },
     {
