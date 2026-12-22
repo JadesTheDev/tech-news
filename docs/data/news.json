@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:05:19.839727+00:00",
+  "updated_at": "2026-12-22T06:49:23.251075+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -43,6 +42,22 @@
     }
   ],
   "articles": [
+    {
+      "id": "97c24acb71cf76f653f54506",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-22T03:49:39+00:00"
+    },
+    {
+      "id": "aa140ca0ac26bc4af93f69b1",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-21T23:05:26+00:00"
+    },
     {
       "id": "8e9a121d2cb8f843fad9344e",
       "title": "Congress approves warrantless surveillance — but swears change is coming",
@@ -335,6 +350,14 @@
       "id": "7bcfd617ed679f324479c874",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac779a82",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-21T00:00:00+00:00"
