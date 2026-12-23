@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:35:53.343676+00:00",
+  "updated_at": "2026-12-23T19:05:35.468429+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -43,6 +42,222 @@
     }
   ],
   "articles": [
+    {
+      "id": "00c25e07155cb8e23e8d601a",
+      "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T19:00:10+00:00"
+    },
+    {
+      "id": "bbd694cad8aed0be2df8eb54",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T18:47:35+00:00"
+    },
+    {
+      "id": "0c03e5f7c0aca42bceb1201d",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-23T18:30:32+00:00"
+    },
+    {
+      "id": "a7021bb8f8f2d65bc569afdc",
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T17:50:51+00:00"
+    },
+    {
+      "id": "f3dfeb78785951eb6d0c7e08",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T17:22:03+00:00"
+    },
+    {
+      "id": "6cb7df4943869e6cd0807223",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T17:20:38+00:00"
+    },
+    {
+      "id": "2dc8c439c741853f6ebc0a8d",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "a04b944b7d212d5a24d2ac54",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "77dd9fc472c299888e829459",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "id": "6a6763d36c90f7bdcfb74c8a",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T16:46:55+00:00"
+    },
+    {
+      "id": "80a48f888933360da5d01272",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-23T16:07:21+00:00"
+    },
+    {
+      "id": "427fda9871f4f408903be60d",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-23T16:01:07+00:00"
+    },
+    {
+      "id": "aab4d1f5e380426b900a50c3",
+      "title": "2026, shipped",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "id": "de5f740acac3ef3d725765f0",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T15:34:47+00:00"
+    },
+    {
+      "id": "c7b994af807178ba0fffe025",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T15:30:14+00:00"
+    },
+    {
+      "id": "bca8baf21235b53dc9f030e8",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T15:15:42+00:00"
+    },
+    {
+      "id": "51a741208226a7658724b727",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T15:13:22+00:00"
+    },
+    {
+      "id": "ed366fd9f88bd5dab99ddc61",
+      "title": "The Top 5 Robotics Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-23T15:00:02+00:00"
+    },
+    {
+      "id": "d0e507b00bde448364dfc797",
+      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "a207e584566699e83c3cd417",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T14:41:35+00:00"
+    },
+    {
+      "id": "b5724d4598ae7e62fceabb15",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-23T14:03:21+00:00"
+    },
+    {
+      "id": "8b034b7acaf9d4e2e6bfce3e",
+      "title": "Guarding the Planet from Solar Storms",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "source": "IEEE Spectrum",
+      "category": "Sustainability",
+      "published": "2026-12-23T14:00:01+00:00"
+    },
+    {
+      "id": "59cb0a8965e8d3606ff003f5",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "id": "7053f9c6073a4af61c274c4a",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-23T13:10:00+00:00"
+    },
+    {
+      "id": "dd29c0e1b5bd88c9b76e2e34",
+      "title": "The year wearables got creepy",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "id": "ad118dc142fcbe4d253e232b",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T12:00:55+00:00"
+    },
+    {
+      "id": "a08bb94bc525a0a4effa0811",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-23T12:00:48+00:00"
+    },
     {
       "id": "3f473db9be9bde8c76b0678e",
       "title": "This $99 phone has a vibe-codable OS",
@@ -58,6 +273,14 @@
       "source": "MIT Technology Review",
       "category": "Science",
       "published": "2026-12-23T10:00:00+00:00"
+    },
+    {
+      "id": "7c825765ca7384c2b9af201f",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-23T00:00:00+00:00"
     },
     {
       "id": "ddbbdc7122db77e09dcb506d",
