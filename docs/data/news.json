@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:31:48.150576+00:00",
+  "updated_at": "2026-12-23T02:32:00.910537+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -42,6 +43,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "ddbbdc7122db77e09dcb506d",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-22T23:14:44+00:00"
+    },
+    {
+      "id": "b3ec849ea60b66db5588fd65",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-22T22:54:35+00:00"
+    },
+    {
+      "id": "aac9ac2416e8adc2832ff324",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-22T22:30:19+00:00"
+    },
     {
       "id": "a13fa100bb54b4081f2950b7",
       "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
