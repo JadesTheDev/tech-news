@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:20:12.875255+00:00",
+  "updated_at": "2026-12-24T23:03:04.468392+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -42,6 +43,22 @@
     }
   ],
   "articles": [
+    {
+      "id": "de8b1ed54f509748d66167c6",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-24T18:44:38+00:00"
+    },
+    {
+      "id": "3a72219d3dbc15acd3c950e2",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "category": "Software",
+      "published": "2026-12-24T18:00:00+00:00"
+    },
     {
       "id": "15b896cc3ae5bac42eeff26b",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
