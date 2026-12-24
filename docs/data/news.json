@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:28:52.084115+00:00",
+  "updated_at": "2026-12-24T08:57:35.470069+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -311,6 +310,14 @@
       "id": "7c825765ca7384c2b9af201f",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "4fab33da78714cc20d4d123f",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI",
       "category": "AI",
       "published": "2026-12-23T00:00:00+00:00"
