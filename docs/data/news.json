@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:57:35.470069+00:00",
+  "updated_at": "2026-12-24T17:20:12.875255+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -43,8 +43,112 @@
   ],
   "articles": [
     {
+      "id": "15b896cc3ae5bac42eeff26b",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T15:30:00+00:00"
+    },
+    {
+      "id": "57b6119322c91891dd57f7b9",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-24T15:00:23+00:00"
+    },
+    {
+      "id": "37b11b08bcd558df7c78b579",
+      "title": "The Top 5 Telecom Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-telecom-stories-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-24T15:00:03+00:00"
+    },
+    {
+      "id": "2f1792d1573d1c2b274ea678",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-24T14:00:03+00:00"
+    },
+    {
+      "id": "82d3a79dd2bc06d71683d872",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-24T13:08:03+00:00"
+    },
+    {
+      "id": "b674bae6cf69338374d45eb9",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-24T13:00:41+00:00"
+    },
+    {
+      "id": "113c9e09523670583be80eda",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "id": "f316dda5f9c36a5ec7af0a7c",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T12:34:55+00:00"
+    },
+    {
+      "id": "771bc689e3390b821d3b1244",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-24T12:00:10+00:00"
+    },
+    {
+      "id": "34700f698502ae967394cb0a",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "id": "84741cb529567be332b56621",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T11:27:03+00:00"
+    },
+    {
+      "id": "70b6a6367853d148c51527de",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-24T10:50:37+00:00"
+    },
+    {
+      "id": "aacc14d8104b77ee54e63845",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
       "id": "75f7637f734c045432474c3b",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "source": "Ars Technica",
       "category": "Technology",
