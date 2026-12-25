@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:48:11.943464+00:00",
+  "updated_at": "2026-12-25T21:22:00.763870+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -42,6 +43,14 @@
     }
   ],
   "articles": [
+    {
+      "id": "fc92e5c70bc2490257e8aa79",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-25T17:00:02+00:00"
+    },
     {
       "id": "631ca3de592ca74411e77833",
       "title": "The Top 5 Consumer Electronics Stories of 2026",
