@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:03:31.698281+00:00",
+  "updated_at": "2026-12-26T17:43:45.085298+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -42,6 +43,38 @@
     }
   ],
   "articles": [
+    {
+      "id": "970c01381978cd51c271aa84",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-26T15:00:02+00:00"
+    },
+    {
+      "id": "a7f0721e86d633aec194b1cc",
+      "title": "The Top 5 Space Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-space-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-26T14:00:02+00:00"
+    },
+    {
+      "id": "5033ff6cca0bb9661e7702c4",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "id": "a1864552dfcfb50c076d0e5d",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-26T12:00:00+00:00"
+    },
     {
       "id": "fc92e5c70bc2490257e8aa79",
       "title": "Video Friday: Happy Robot Holidays 2026!",
