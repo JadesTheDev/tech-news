@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:23:59.583554+00:00",
+  "updated_at": "2026-12-26T11:03:31.698281+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
