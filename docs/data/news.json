@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:57:26.332070+00:00",
+  "updated_at": "2026-12-27T16:59:32.848181+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -43,6 +42,38 @@
     }
   ],
   "articles": [
+    {
+      "id": "711cf7f3c85b23f690c5ffab",
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-27T15:00:02+00:00"
+    },
+    {
+      "id": "53c285e8b7e36777fe0358c5",
+      "title": "The Top 5 Energy Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-power-energy-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-27T14:00:01+00:00"
+    },
+    {
+      "id": "7a33fa1f0d31b7bfc38923f0",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "id": "8f6a8caeaae5522c12712144",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-27T12:00:00+00:00"
+    },
     {
       "id": "970c01381978cd51c271aa84",
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
