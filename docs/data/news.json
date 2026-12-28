@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:52:17.916831+00:00",
+  "updated_at": "2026-12-28T19:11:35.042313+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -43,12 +44,156 @@
   ],
   "articles": [
     {
+      "id": "0f4cfdbe161125f0fafb2d89",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-28T17:16:06+00:00"
+    },
+    {
+      "id": "03a243751a206fe90f2ce22b",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-28T17:05:07+00:00"
+    },
+    {
+      "id": "d4272dc551ebccbead8f178b",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-28T15:46:39+00:00"
+    },
+    {
+      "id": "cff45173d5416087ebe555e5",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T15:13:10+00:00"
+    },
+    {
+      "id": "a8a5b10d9ee9313f471bf980",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "Ars Technica",
+      "category": "Security",
+      "published": "2026-12-28T15:13:05+00:00"
+    },
+    {
+      "id": "2d95b016f60f008332059b4d",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-28T15:00:03+00:00"
+    },
+    {
+      "id": "341679192bd1b8ebb838341a",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-28T14:00:34+00:00"
+    },
+    {
+      "id": "a068cc82a301aff097ace3b6",
+      "title": "The Top 5 Semiconductor Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-28T14:00:02+00:00"
+    },
+    {
+      "id": "a87483e22b0e0a9fe9d9e591",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "id": "0dedfcf6a7e464994fe2a9bd",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "5a5a3ce35c17703f7934de00",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T13:00:00+00:00"
+    },
+    {
+      "id": "9cddf240f6998b29f6b7a19d",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "id": "1265a94f1eed19cd23a21545",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-28T12:00:05+00:00"
+    },
+    {
+      "id": "a357d33196b81183c676c997",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "7998aa4757501d6d13b41d59",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "ee44b62c8b76728e7424e33d",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "id": "ca3c38cd6900152450409c0a",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-28T10:00:00+00:00"
+    },
+    {
       "id": "711cf7f3c85b23f690c5ffab",
       "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
       "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
       "source": "IEEE Spectrum",
       "category": "Hardware",
       "published": "2026-12-27T15:00:02+00:00"
+    },
+    {
+      "id": "a696edd28276d6cb91fad21d",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "published": "2026-12-27T14:50:31+00:00"
     },
     {
       "id": "53c285e8b7e36777fe0358c5",
