@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:43:50.878051+00:00",
+  "updated_at": "2026-12-29T21:17:43.481174+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -43,6 +42,102 @@
     }
   ],
   "articles": [
+    {
+      "id": "27fc28df53624caf404ec1fc",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-29T20:41:40+00:00"
+    },
+    {
+      "id": "c72f9d0df8ea6cc2ebbc65c9",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-29T18:10:01+00:00"
+    },
+    {
+      "id": "403870212f3c798094aa32df",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T16:30:00+00:00"
+    },
+    {
+      "id": "eb38f4030a2b0e16cab57ec7",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T16:04:50+00:00"
+    },
+    {
+      "id": "ce969faaa20834e2118b194d",
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-29T15:00:03+00:00"
+    },
+    {
+      "id": "21a959cad4349ef9adbaca0f",
+      "title": "The Top 5 AI Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-ai-news-2026",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-29T14:00:03+00:00"
+    },
+    {
+      "id": "61143574474330525ec690cf",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "34a2a7d0fa9c1b56b9ba25aa",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "410813efb31a7a331ce8237f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-29T13:57:14+00:00"
+    },
+    {
+      "id": "37b7c787d55b20ed8bc6f947",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-29T13:00:18+00:00"
+    },
+    {
+      "id": "b693adb911cd1e4fee1bf142",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "4ba18e54e15e3f2b188d6729",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T13:00:00+00:00"
+    },
     {
       "id": "197790bfb527e37fb06de874",
       "title": "Film Technica: Our top picks for the best films of 2026",
