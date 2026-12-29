@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:02:12.817250+00:00",
+  "updated_at": "2026-12-29T12:43:50.878051+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -43,6 +43,46 @@
     }
   ],
   "articles": [
+    {
+      "id": "197790bfb527e37fb06de874",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-29T12:00:15+00:00"
+    },
+    {
+      "id": "b0a03eb6cb41adb4d6376915",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "id": "5f7be6b405c87c77a556d0be",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-29T11:11:29+00:00"
+    },
+    {
+      "id": "db2e38410652bdab2a303e5d",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "id": "97c8a3f9b57abad4513c4ab5",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "category": "Security",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
     {
       "id": "f348a95526f80240feff58ca",
       "title": "Trump's attempts to prop up coal aren't working",
