@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:57:57.310414+00:00",
+  "updated_at": "2026-12-30T19:40:22.018620+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -42,6 +42,86 @@
     }
   ],
   "articles": [
+    {
+      "id": "222bf6488e27452ecea41ace",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-30T18:25:25+00:00"
+    },
+    {
+      "id": "ba7e50009db05936b3591e4b",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-30T15:23:46+00:00"
+    },
+    {
+      "id": "d02c76042aeec2e7e6a90ae4",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-30T15:00:03+00:00"
+    },
+    {
+      "id": "8fc32d8966601f43d36d5409",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T14:28:47+00:00"
+    },
+    {
+      "id": "ad66a668ea4722baedb2ca51",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "id": "2b61cc2deedb02bc671b20e8",
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/top-tech-january-2027",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2026-12-30T13:51:35+00:00"
+    },
+    {
+      "id": "43df610a2608fcd6f897f8bc",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-30T13:00:27+00:00"
+    },
+    {
+      "id": "d59403fd4f355a26146a132c",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "id": "da75935d44115504efcc6acc",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-30T12:00:04+00:00"
+    },
+    {
+      "id": "0663f045dc6f9026c94bc8be",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T12:00:00+00:00"
+    },
     {
       "id": "883136570bdb24c819a54f48",
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
