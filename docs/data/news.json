@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:45:24.010075+00:00",
+  "updated_at": "2026-12-30T11:57:57.310414+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,8 +28,7 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "OK",
-      "count": 60
+      "status": "Unavailable; previous headlines retained"
     },
     {
       "name": "Hugging Face",
@@ -43,6 +42,38 @@
     }
   ],
   "articles": [
+    {
+      "id": "883136570bdb24c819a54f48",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T11:00:48+00:00"
+    },
+    {
+      "id": "9d115d4bddf3915466e28225",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-30T10:00:00+00:00"
+    },
+    {
+      "id": "d71fd2ebd06b7d1285d4dba8",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review",
+      "category": "Sustainability",
+      "published": "2026-12-30T10:00:00+00:00"
+    },
+    {
+      "id": "df3ff98473c97ac1b95cf7cc",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2026-12-30T10:00:00+00:00"
+    },
     {
       "id": "86f0d9a90acb306dfdfda13c",
       "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
