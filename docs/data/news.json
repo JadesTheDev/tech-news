@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:40:22.018620+00:00",
+  "updated_at": "2026-12-31T01:06:56.168377+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -42,6 +42,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "e681fa02979704aeb607b748",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-30T22:59:07+00:00"
+    },
+    {
+      "id": "4eaa315f1edc2f78f4c1a55e",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-30T21:07:58+00:00"
+    },
+    {
+      "id": "868c8629587b9d9c32afdccc",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2026-12-30T20:12:33+00:00"
+    },
     {
       "id": "222bf6488e27452ecea41ace",
       "title": "Trump signs ban on prediction market gambling involving war and death",
