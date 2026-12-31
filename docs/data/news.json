@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:57:26.643959+00:00",
+  "updated_at": "2026-12-31T23:42:08.019439+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -28,7 +28,8 @@
     },
     {
       "name": "Google DeepMind",
-      "status": "Unavailable; previous headlines retained"
+      "status": "OK",
+      "count": 60
     },
     {
       "name": "Hugging Face",
@@ -42,6 +43,14 @@
     }
   ],
   "articles": [
+    {
+      "id": "b7a8ebb1a76e555ee074bc81",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2026-12-31T19:24:54+00:00"
+    },
     {
       "id": "162227bf2553824af159c607",
       "title": "Here’s to a Year of Innovating Interestingly",
@@ -233,6 +242,14 @@
       "source": "MIT Technology Review",
       "category": "Science",
       "published": "2026-12-30T10:00:00+00:00"
+    },
+    {
+      "id": "bd9980bea6647d2dc4f8e89d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "AI",
+      "published": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "86f0d9a90acb306dfdfda13c",
