@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:08:22.544404+00:00",
+  "updated_at": "2027-01-01T16:47:10.029252+00:00",
   "sources": [
     {
       "name": "Ars Technica",
@@ -43,6 +43,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "8631616d2d3d0e8461310903",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2027-01-01T16:21:15+00:00"
+    },
+    {
+      "id": "c661db02f408c7a173c8ac93",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2027-01-01T14:11:07+00:00"
+    },
+    {
+      "id": "0abcbc34506f020f9c8b58f4",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2027-01-01T14:00:02+00:00"
+    },
+    {
+      "id": "218057cd2064188df29e76c4",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "64cff4f5d0de3b2e0b742eef",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "739a2bee42024203329b9ec6",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "bd284e6c4ff1b3346e99e8c3",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge",
+      "category": "Technology",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "edf7b9567d1f174029369a49",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "a3112adc697f3dc71e542b87",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "published": "2027-01-01T10:00:00+00:00"
+    },
     {
       "id": "b7a8ebb1a76e555ee074bc81",
       "title": "What made California storms bad enough to postpone the Rose Parade",
